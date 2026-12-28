@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "b2b-contact-tech-stack-enricher",
+  "title": "B2B Website Contact, Social & Tech Stack Enricher (MCP Ready)",
+  "description": "Ultra-fast, low-compute HTTP enricher for AI agents and outbound teams. Extracts verified public business emails, LinkedIn/X/GitHub links, and detected SaaS/marketing tech stacks (Shopify, HubSpot, Webflow, Next.js, Stripe, Intercom, GA4) from any list of company domains.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "./Dockerfile"
+}

@@ -1,0 +1,29 @@
+{
+  "title": "B2B Website Contact & Tech Stack Enricher Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "domains": {
+      "title": "Target Website URLs or Domains",
+      "type": "array",
+      "description": "List of company domains or URLs to enrich (e.g. ['ayautomate.com', 'https://yesoptimist.com']).",
+      "editor": "stringList",
+      "prefill": ["ayautomate.com", "yesoptimist.com", "nogood.io"]
+    },
+    "checkContactPage": {
+      "title": "Also scan /contact & /about pages",
+      "type": "boolean",
+      "description": "If no public email is found on the homepage, automatically fetch /contact and /about pages.",
+      "default": true
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrency",
+      "type": "integer",
+      "description": "Number of websites to enrich in parallel (pure HTTP, ultra-low memory).",
+      "default": 15,
+      "minimum": 1,
+      "maximum": 50
+    }
+  },
+  "required": ["domains"]
+}

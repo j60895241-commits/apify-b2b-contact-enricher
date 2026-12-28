@@ -1,0 +1,13 @@
+{
+  "name": "apify-b2b-contact-enricher",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP-ready Apify Actor for ultra-fast B2B website contact email, social profile, and tech stack enrichment.",
+  "scripts": {
+    "start": "node src/main.js",
+    "test:local": "node src/main.js --local"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  }
+}
