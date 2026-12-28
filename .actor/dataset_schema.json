@@ -1,0 +1,28 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Enriched Contacts Overview",
+      "transformation": {
+        "fields": [
+          "domain",
+          "primaryEmail",
+          "techStack",
+          "title",
+          "url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "domain": { "label": "Domain", "format": "text" },
+          "primaryEmail": { "label": "Primary Email", "format": "text" },
+          "techStack": { "label": "Tech Stack", "format": "array" },
+          "title": { "label": "Title", "format": "text" },
+          "url": { "label": "URL", "format": "link" }
+        }
+      }
+    }
+  }
+}

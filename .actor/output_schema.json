@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "B2B Contact & Tech Stack Enricher Output",
+  "properties": {
+    "enrichedDomains": {
+      "type": "string",
+      "title": "Enriched B2B Contacts & Tech Stack Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
